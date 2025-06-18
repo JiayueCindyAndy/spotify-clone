@@ -2,7 +2,7 @@
 const nextConfig = {
     images: {
         domains: [
-            "mbjptmflursnsonqmsfm.supabase.co"
+            "gyfyimvwydnlsdpbikqs.supabase.co"
         ]
     }
 };
